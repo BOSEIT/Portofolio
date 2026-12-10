@@ -88,7 +88,7 @@ const portfolioData = {
             "eyebrow": "Recent Impact Snapshot",
             "title": "Operational Risk & Revenue Intelligence",
             "metrics": [
-                { "val": "Rp222.85M", "label": "Paid Claim Risk Audited (1,165 Cases)" },
+                { "val": "36% Rate", "label": "Claim Risk Audited (Jan–Aug 2026)" },
                 { "val": "Rp4.49B", "label": "Win-Back Pipeline (257 Accounts)" },
                 { "val": "98.75%", "label": "CKD Screening Test Accuracy" },
                 { "val": "Rp46.51M", "label": "Retail Sales & Margin Mapped" }
@@ -101,8 +101,8 @@ const portfolioData = {
     },
     "stats": [
         {
-            "val": "1,165+",
-            "label": "Complaint & Claim Cases Audited"
+            "val": "36%",
+            "label": "Claim Rate Risk Benchmarked"
         },
         {
             "val": "1,977",
@@ -173,6 +173,34 @@ const portfolioData = {
             "tag": "Survey Analytics",
             "reportUrl": "",
             "reportLabel": ""
+        },
+        {
+            "url": "./assets/PBIDesktop_IX74fjTs3W.png",
+            "caption": "Dashboard Sales Performance",
+            "tag": "Power BI • Revenue",
+            "reportUrl": "",
+            "reportLabel": ""
+        },
+        {
+            "url": "./assets/PBIDesktop_PUEfpkm4QX.png",
+            "caption": "Dashboard Transaksi Penjualan",
+            "tag": "Power BI • Operations",
+            "reportUrl": "",
+            "reportLabel": ""
+        },
+        {
+            "url": "./assets/PBIDesktop_ZQYTJTUkjx.png",
+            "caption": "Dashboard Invoice Detail",
+            "tag": "Power BI • Finance",
+            "reportUrl": "",
+            "reportLabel": ""
+        },
+        {
+            "url": "./assets/PBIDesktop_cltAIiV8CM.png",
+            "caption": "Dashboard Analisis Fee & Pajak",
+            "tag": "Power BI • Tax & Fee",
+            "reportUrl": "",
+            "reportLabel": ""
         }
     ],
     "approach": {
@@ -236,10 +264,10 @@ const portfolioData = {
         {
             "id": 12,
             "category": "Power BI",
-            "metric": "Rp222.85M Paid Claim • 36% Rate",
+            "metric": "36% Claim Rate • Jan–Aug 2026",
             "title": "Complaint & Claim Analysis – Operational and Financial Risk Assessment",
             "subtitle": "Power BI & Excel • Logistics Risk & Root Cause • Jan–Aug 2026",
-            "desc": "Auditing 1,165 complaint & claim cases across vendors, SBUs, and shipment processes to isolate high-risk customers, root causes, and Rp222.85M in Paid Claims.",
+            "desc": "Auditing complaint & claim cases across vendors, SBUs, and shipment processes to isolate high-risk customers, root causes, and financial impact (36% Claim Rate).",
             "tech": "Power BI (DAX & Power Query), Microsoft Excel, Root Cause & Risk Segmentation",
             "img": "./assets/projects/complaint-intel-overview.jpeg",
             "gallery": [
@@ -251,72 +279,70 @@ const portfolioData = {
                 "./assets/projects/complaint-intel-account.jpeg",
                 "./assets/projects/complaint-intel-category.jpeg",
                 "./assets/projects/complaint-intel-bubble.jpeg",
-                "./assets/projects/complaint-raw-data.jpeg",
-                "./assets/projects/complaint-target-okt.jpeg",
-                "./assets/projects/complaint-rate-method.jpeg"
+                "./assets/projects/complaint-raw-data.jpeg"
             ],
             "reportUrl": "",
             "reportLabel": "",
-            "problemStatement": "Perusahaan menangani banyak complaint dan claim dari customer yang berasal dari berbagai vendor, cabang operasional (SBU), dan proses shipment. Namun, tingginya jumlah complaint belum tentu menunjukkan besarnya kerugian finansial yang ditanggung perusahaan. Beberapa kasus dengan frekuensi rendah justru dapat menghasilkan nilai claim yang cukup besar.\n\nDiperlukan analisis lebih lanjut untuk mengetahui sumber complaint, kategori permasalahan, customer dengan risiko finansial tinggi, serta faktor operasional penyebab claim guna menentukan prioritas perbaikan berdasarkan frekuensi kasus maupun dampak finansial.",
+            "problemStatement": "Perusahaan menangani banyak complaint dan claim dari customer yang berasal dari berbagai vendor, cabang operasional (SBU), dan proses shipment. Namun, tingginya jumlah complaint belum tentu menunjukkan besarnya kerugian finansial yang ditanggung perusahaan. Beberapa kasus dengan frekuensi rendah justru dapat menghasilkan nilai claim yang cukup besar.\n\nDalam hal ini diperlukan analisis lebih lanjut untuk mengetahui sumber complaint, kategori permasalahan, customer yang memiliki risiko finansial tinggi, serta faktor operasional yang menyebabkan terjadinya claim. Hasil analisis ini diharapkan dapat membantu perusahaan menentukan prioritas perbaikan berdasarkan frekuensi kasus maupun dampak finansial yang ditimbulkan.",
             "purposes": [
                 "Mengidentifikasi pola complaint dan claim berdasarkan vendor, SBU, failure location, dan kategori permasalahan.",
                 "Mengukur dampak finansial melalui total Paid Claim, Claim Rate, dan rata-rata nilai claim.",
                 "Mengidentifikasi customer dan commodity dengan tingkat risiko finansial tertinggi.",
-                "Menganalisis tren complaint dan claim berdasarkan periode bulanan (Januari–Agustus 2026).",
-                "Menemukan root cause yang paling banyak berkontribusi terhadap kerugian perusahaan sebagai dasar prioritas perbaikan operasional."
+                "Menganalisis tren complaint dan claim berdasarkan periode bulanan.",
+                "Menemukan root cause yang paling banyak berkontribusi terhadap kerugian perusahaan sebagai dasar penentuan prioritas perbaikan operasional."
             ],
             "analysisMethods": {
-                "dataset": "Data complaint & claim perusahaan periode 2026 (tren bulanan Jan–Agu 2026 & analisis khusus customer ABC).",
+                "dataset": "Data complaint & claim perusahaan periode 2026, dengan analisis tren bulanan Januari–Agustus 2026 dan analisis khusus customer ABC.",
                 "attributes": "Vendor, SBU, failure location, complaint category, customer name, customer KYC, commodity, root cause, status complaint/claim, potential claim, approved claim, paid claim, dan periode transaksi.",
-                "tools": "Microsoft Power BI & Microsoft Excel",
+                "tools": "Microsoft Power BI dan Microsoft Excel",
                 "techniques": [
-                    "Descriptive Analysis untuk jumlah complaint, claim, dan dampak finansial.",
-                    "Trend Analysis untuk perubahan jumlah claim dan Paid Claim setiap bulan.",
+                    "Descriptive Analysis untuk melihat jumlah complaint, claim, dan dampak finansial.",
+                    "Trend Analysis untuk mengidentifikasi perubahan jumlah claim dan Paid Claim setiap bulan.",
                     "Comparative Analysis untuk membandingkan performa vendor, SBU, dan customer.",
-                    "Financial Impact Analysis untuk nilai kerugian dan rata-rata claim per kasus.",
-                    "Root Cause Analysis untuk penyebab utama permasalahan operasional.",
-                    "Risk Segmentation untuk membedakan kasus frekuensi tinggi vs dampak finansial tinggi."
+                    "Financial Impact Analysis untuk mengukur nilai kerugian dan rata-rata claim per kasus.",
+                    "Root Cause Analysis untuk mengidentifikasi penyebab utama permasalahan operasional.",
+                    "Risk Segmentation untuk membedakan kasus dengan frekuensi tinggi dan kasus dengan dampak finansial tinggi."
                 ]
             },
             "analysisProcess": [
                 {
                     "step": "Data Exploration & Preparation",
-                    "detail": "Memahami struktur data dan transformasi pada Power Query: standarisasi format, pemeriksaan data invalid & null, pemisahan tabel untuk Manage Relationships, serta pengelompokan berdasarkan vendor, SBU, customer, kategori complaint, failure loc, dan root cause."
+                    "detail": "Memahami struktur data dan melakukan transform data dengan standarisasi format data pada Power Query, memeriksa invalid dan data null, membagi tabel menjadi beberapa tabel agar dapat diolah pada Manage Relationships, serta mengelompokkan informasi berdasarkan vendor, SBU, customer, kategori complaint, failure loc, dan root cause."
                 },
                 {
                     "step": "KPI Calculation",
-                    "detail": "Menyusun indikator utama (Total Complaint & Claim, Claim Rate, Total Paid Claim, Average Paid Claim per Claim) menggunakan measure formula DAX."
+                    "detail": "Menyusun indikator utama seperti Total Complaint & Claim, Claim Rate, Total Paid Claim, dan Average Paid Claim per Claim untuk mengukur tingkat permasalahan dan dampak finansial dengan menambahkan measure dengan formula DAX."
                 },
                 {
                     "step": "Dashboard Development",
-                    "detail": "Membangun dashboard Power BI untuk distribusi complaint, perbandingan vendor & SBU, tren claim bulanan, financial impact, dan analisis root cause."
+                    "detail": "Membangun dashboard Power BI untuk menampilkan distribusi complaint, perbandingan vendor dan SBU, trend claim bulanan, financial impact, serta analisis root cause."
                 },
                 {
                     "step": "Data Analysis & Risk Identification",
-                    "detail": "Membandingkan frekuensi complaint dengan jumlah claim dan nilai Paid Claim untuk memetakan customer, vendor, kategori, dan proses berisiko tertinggi."
+                    "detail": "Membandingkan frekuensi complaint dengan jumlah claim dan nilai Paid Claim untuk melihat customer, vendor, kategori, serta proses operasional yang memiliki risiko paling tinggi."
                 },
                 {
                     "step": "Insight & Business Recommendation",
-                    "detail": "Menyusun temuan utama dan rekomendasi perbaikan operasional berbasis risiko."
+                    "detail": "Menyusun temuan utama dan rekomendasi perbaikan."
                 }
             ],
             "keyFindings": [
-                "Dari total 1.165 kasus, sebanyak 416 berakhir menjadi claim finansial dan 749 merupakan complaint tanpa claim. Total Paid Claim mencapai ~Rp222,85 juta (rata-rata Rp535,7 ribu/claim, Claim Rate 36%) — membuktikan volume complaint tinggi tidak selalu sejalan dengan dampak finansial.",
-                "SBU APA menyumbang 88,2% dari keseluruhan kasus (dominan Late Delivery, Missing, Scan Compliance, Dispute POD), sedangkan SBU REX sebesar 11,6% dengan tingkat konversi claim tinggi yang didominasi kategori Damage; SBU SSA masih terlalu kecil untuk perbandingan.",
-                "Kerugian finansial tidak hanya berasal dari vendor, tetapi juga lemahnya pengawasan operasional internal (ketidakpatuhan SOP tim operasional station, security, dan kurir pada proses handover dan pengecekan barang).",
-                "Analisis khusus customer MMM menunjukkan kategori Missing menyumbang ~69% total claim dan ~84% total Paid Claim, sedangkan Damage berfrekuensi rendah namun bernilai claim tinggi per kasus. MMX memiliki volume claim tertinggi, sementara MMY memiliki Claim Rate tertinggi (75%).",
-                "Lima root cause terbesar pada kategori Missing menyumbang ~65% total Paid Claim kategori tersebut — terbesar berasal dari proses handover Warehouse MMM ke Driver Trucking akibat tidak adanya verifikasi detail berbasis AWB (hanya menghitung jumlah fisik)."
+                "Dari total XX complaint, sebanyak X complaint berakhir menjadi claim finansial, sedangkan X lainnya merupakan complaint tanpa claim. Total Paid Claim mencapai sekitar RpX juta dengan rata-rata RpX ribu per claim atau dengan claim rate 36%. Temuan ini menunjukkan bahwa tingginya volume complaint tidak selalu sejalan dengan besarnya dampak finansial.",
+                "SBU APA menyumbang X kasus complaint atau 88,2% dari keseluruhan data, dengan Claim Rate sebesar X% (permasalahan tersebar di Late Delivery, Missing, Scan Compliance, dan Dispute POD). SBU REX memiliki X complaint atau 11,6%, tetapi sebanyak X kasus berakhir menjadi claim (Claim Rate sekitar X%) dengan kategori Damage paling dominan. SBU SSA hanya memiliki X complaint sehingga belum cukup representatif untuk dijadikan dasar perbandingan.",
+                "Analisis root cause menunjukkan bahwa kerugian finansial tidak hanya berasal dari kesalahan vendor, tetapi juga dari lemahnya pengawasan proses operasional internal. Salah satu root cause dengan nilai claim tertinggi mencapai sekitar RpX juta yang berkaitan dengan ketidakpatuhan SOP oleh tim operasional station, security, dan kurir. Permasalahan handover dan pengecekan barang di station secara keseluruhan menyumbang kerugian sekitar RpX juta.",
+                "Analisis khusus customer MMM menunjukkan kategori Missing menjadi sumber kerugian paling dominan, dengan kontribusi sekitar 69% dari total claim dan 84% dari total Paid Claim atau sekitar RpX juta. Sementara itu, kategori Damage menghasilkan Paid Claim sekitar RpX juta meskipun hanya terdapat X kasus. Berdasarkan customer, MMX memiliki volume claim tertinggi, sedangkan MMY memiliki Claim Rate tertinggi sebesar 75% dan rata-rata Paid Claim sekitar RpX juta per kasus.",
+                "Dari lima root cause dengan nilai Paid Claim terbesar pada kategori Missing, total kerugiannya mencapai sekitar RpX juta atau 65% dari total Paid Claim kategori tersebut. Permasalahan terbesar berasal dari proses handover barang dari Warehouse MMM ke Driver Trucking dengan nilai claim sekitar RpX juta, akibat tidak adanya verifikasi detail berdasarkan AWB dan serah terima yang hanya menghitung jumlah fisik barang."
             ],
             "recommendations": [
-                "Strengthen Operational Control & SOP Compliance: Perketat pengawasan handover, loading-unloading, scanning, dan sorting dengan verifikasi berbasis AWB, pengecekan fisik, marking paket, dan dokumentasi serah terima.",
-                "Prioritize Missing & Damage Prevention: Fokuskan perbaikan Missing pada customer MMM (warehouse, gateway, delivery) serta pengawasan packaging, handling, dan loading-unloading untuk Damage.",
-                "Implement Customer-Based Risk Monitoring: Fokuskan MMM pada pengurangan frekuensi complaint, MMX pada penurunan claim finansial, dan investigasi lanjut untuk MMY karena nilai claim per kasus yang tinggi.",
-                "Evaluate Vendor & SBU Performance: Evaluasi berkala vendor dan SBU berdasarkan volume complaint, Claim Rate, dan Paid Claim — fokus pengurangan volume di SBU APA dan pencegahan Damage di SBU REX.",
-                "Improve Claim Documentation & Monitoring: Pastikan setiap kasus memiliki kronologi dan bukti pendukung jelas serta monitoring rutin Potential Claim, Approved Claim, dan Paid Claim."
+                "Strengthen Operational Control & SOP Compliance: Memperketat pengawasan pada proses handover, loading-unloading, scanning, dan sorting. Setiap perpindahan barang perlu dilengkapi verifikasi berdasarkan AWB, pengecekan jumlah fisik, marking paket, serta dokumentasi serah terima untuk mengurangi risiko kehilangan barang.",
+                "Prioritize Missing & Damage Prevention: Memprioritaskan perbaikan kategori Missing pada customer MMM melalui evaluasi proses warehouse, gateway, dan delivery. Sementara itu, kategori Damage perlu mendapatkan pengawasan tambahan pada proses packaging, handling, dan loading-unloading.",
+                "Implement Customer Based Risk Monitoring: Melakukan monitoring berdasarkan karakteristik risiko masing-masing customer. MMM perlu difokuskan pada pengurangan frekuensi complaint, MMX pada penurunan claim finansial, sedangkan MMY membutuhkan investigasi lebih lanjut karena memiliki rata-rata nilai claim per kasus yang tinggi.",
+                "Evaluate Vendor & SBU Performance: Melakukan evaluasi berkala terhadap vendor dan masing-masing SBU berdasarkan jumlah complaint, Claim Rate, serta Paid Claim. Perbaikan operasional SBU APA difokuskan pada pengurangan volume complaint, sedangkan SBU REX perlu memprioritaskan pencegahan Damage.",
+                "Improve Claim Documentation & Monitoring: Memastikan setiap kasus memiliki kronologi, bukti pendukung, dan dokumentasi yang jelas agar proses investigasi dan persetujuan claim dapat berjalan lebih baik. Perusahaan juga perlu memonitor Potential Claim, Approved Claim, dan Paid Claim untuk mengetahui perkembangan risiko finansial setiap periode."
             ],
-            "challenge": "Perusahaan menangani 1.165 kasus complaint & claim lintas vendor, SBU, dan shipment di mana frekuensi complaint tinggi belum tentu mencerminkan besarnya kerugian finansial.",
+            "challenge": "Perusahaan menangani banyak complaint dan claim lintas vendor, SBU, dan proses shipment di mana frekuensi complaint tinggi belum tentu mencerminkan besarnya kerugian finansial.",
             "solution": "Mengolah data pada Power Query, merancang skema relasi & measure DAX di Power BI, serta melakukan Risk Segmentation dan Root Cause Analysis periode Jan–Agu 2026.",
-            "result": "Mengisolasi Rp222,85 juta Paid Claim (416 claim, 36% Claim Rate), memetakan risiko SBU APA (88,2%) vs REX (11,6%), serta merumuskan 5 rekomendasi kontrol SOP & verifikasi AWB."
+            "result": "Memetakan Claim Rate 36%, sebaran risiko SBU APA (88,2%) vs REX (11,6%), kontribusi kategori Missing (69% claim / 84% Paid Claim pada customer MMM), serta 5 rekomendasi kontrol SOP dan verifikasi AWB."
         },
         {
             "id": 13,
@@ -331,9 +357,7 @@ const portfolioData = {
                 "./assets/projects/seg-overview.jpeg",
                 "./assets/projects/seg-monthly-trend.jpeg",
                 "./assets/projects/seg-agent-pivot.jpeg",
-                "./assets/projects/seg-excel-formula.jpeg",
-                "./assets/projects/tsr-daily-report.jpeg",
-                "./assets/projects/tsr-lead-scoring.jpeg"
+                "./assets/projects/seg-excel-formula.jpeg"
             ],
             "reportUrl": "",
             "reportLabel": "",
@@ -612,6 +636,98 @@ const portfolioData = {
             "challenge": "Navigating the volatile Jakarta property market requires data-backed insights rather than speculation.",
             "solution": "Cleaned and modeled housing data using Linear Regression, focusing on feature selection (Location, Square Footage) to explain price variance.",
             "result": "Delivered a model with an R² score of 93%, indicating a very strong correlation between the selected features and market prices, useful for fair-value assessment."
+        },
+        {
+            "id": 7,
+            "category": "Python & ML",
+            "metric": "500 Transactions",
+            "title": "Restaurant Sales Patterns (Apriori)",
+            "subtitle": "Market Basket Analysis • 500 Transactions",
+            "desc": "Uncovering hidden product associations to drive cross-selling strategies in the food and beverage sector.",
+            "tech": "Python, Apriori Algorithm, Association Rule Mining",
+            "img": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000&auto=format&fit=crop",
+            "gallery": [
+                "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000&auto=format&fit=crop"
+            ],
+            "reportUrl": "",
+            "reportLabel": "",
+            "challenge": "The restaurant wanted to increase the average order value (AOV) but didn't know which items were frequently bought together.",
+            "solution": "Applied the Apriori algorithm to 500 transaction records to discover rules like 'If buying Item A, likely to buy Item B'.",
+            "result": "Identified strong product pairings, enabling the creation of 'Combo Menu' recommendations that naturally encourage customers to order more items."
+        },
+        {
+            "id": 8,
+            "category": "Excel & BI",
+            "metric": "3,900 Rows",
+            "title": "Annual Consumer Behavior Dashboard",
+            "subtitle": "Excel • Strategic Analytics • 3,900 Rows",
+            "desc": "Interactive Excel dashboard analyzing purchasing patterns across 3,900 transactions to drive inventory decisions.",
+            "tech": "Excel (Pivot Tables, Slicers, Charts)",
+            "img": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop",
+            "gallery": [
+                "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop"
+            ],
+            "reportUrl": "",
+            "reportLabel": "",
+            "challenge": "Client needed to optimize marketing spend but lacked visibility into which demographic segments were most profitable across different states.",
+            "solution": "Built a dynamic dashboard enabling multi-variable filtering (Age, Gender, Location). Conducted descriptive statistical analysis to find correlations.",
+            "result": "Discovered that Males aged 41-50 are the highest spending demographic. Identified 'Clothing' as a high-demand category in Montana/California."
+        },
+        {
+            "id": 9,
+            "category": "Python & ML",
+            "metric": "K=5 Clusters",
+            "title": "Customer Segmentation (K-Means)",
+            "subtitle": "Python • Machine Learning • Clustering",
+            "desc": "Unsupervised Learning project to segment mall customers into 5 distinct groups for hyper-personalized marketing.",
+            "tech": "Python, Scikit-Learn, K-Means, Matplotlib",
+            "img": "https://images.unsplash.com/photo-1556740758-90de374c12ad?q=80&w=1000&auto=format&fit=crop",
+            "gallery": [
+                "https://images.unsplash.com/photo-1556740758-90de374c12ad?q=80&w=1000&auto=format&fit=crop"
+            ],
+            "reportUrl": "",
+            "reportLabel": "",
+            "challenge": "Generic marketing blasts were yielding low conversion rates. Needed to differentiate between 'High Spenders' and 'Budget Shoppers'.",
+            "solution": "Applied the Elbow Method to determine the optimal number of clusters (K=5) based on Annual Income vs. Spending Score. Removed outliers before training.",
+            "result": "Identified a critical 'High Income, Low Spend' segment. Recommended a 'Value-Based Campaign' for this group to increase conversion."
+        },
+        {
+            "id": 14,
+            "category": "Other Projects",
+            "metric": "0.08% KYC Rate • Max 72 Target",
+            "title": "Category Complaint Rate Method – Max Complaint Target Modeling",
+            "subtitle": "Other Projects • Excel & SCOR Framework • Oct 2026 Target",
+            "desc": "Classifying 45 KYC customers into High, Medium, and Low complaint rate tiers to establish a transparent October 2026 maximum complaint target aligned with SCOR benchmarks.",
+            "tech": "Microsoft Excel, SCOR Benchmark, Target Reduction Modeling",
+            "img": "./assets/projects/complaint-rate-method.jpeg",
+            "gallery": [
+                "./assets/projects/complaint-rate-method.jpeg",
+                "./assets/projects/complaint-target-okt.jpeg"
+            ],
+            "reportUrl": "",
+            "reportLabel": "",
+            "challenge": "Operational teams needed a clear, objective way to set monthly complaint ceilings per KYC customer without applying flat arbitrary targets across vastly different shipment volumes.",
+            "solution": "Built a 3-step Category Complaint Rate model in Excel (Jan–Sep 2026 baseline across 45 KYC accounts and 863,874 shipments) grouping accounts into High (>=1%, -20% reduction), Medium (>0.5%–<1%, -10%), and Low (<=0.5%, 0%) tiers aligned with the 1%–2% SCOR tolerance benchmark.",
+            "result": "Established an actionable October 2026 ceiling of max 72–74 complaints across 45 KYC accounts (5 High, 2 Medium, 38 Low) with automated per-customer monthly target tracking."
+        },
+        {
+            "id": 15,
+            "category": "Other Projects",
+            "metric": "1,544 Leads • 137 Hot/Warm",
+            "title": "Telesales Daily Follow-Up & Lead Priority Scoring Report",
+            "subtitle": "Other Projects • Google Sheets & Lead Scoring • Nov–Dec 2026",
+            "desc": "Daily telesales outreach dashboard and weighted lead-scoring model tracking 1,544 customer follow-ups, call success rates, and Hot/Warm/Cold lead distribution by city, industry, and commodity.",
+            "tech": "Google Sheets, Weighted Lead Scoring, Daily KPI Dashboard",
+            "img": "./assets/projects/tsr-daily-report.jpeg",
+            "gallery": [
+                "./assets/projects/tsr-daily-report.jpeg",
+                "./assets/projects/tsr-lead-scoring.jpeg"
+            ],
+            "reportUrl": "",
+            "reportLabel": "",
+            "challenge": "Telesales representatives needed standardized lead qualification and daily call-outcome visibility across 1,544 prospect records to focus effort on ready-to-convert accounts.",
+            "solution": "Built an automated Google Sheets scoring rubric (Shipment Volume, Interest, Decision Maker, Timeline -> Total Score -> Hot/Warm/Cold Lead Priority) linked to a Daily Performance Dashboard tracking call attempts, success rate vs 30% target, and top cities/industries.",
+            "result": "Tracked 1,064 contacted leads (68.91% contacted rate, 215 success contacts / 20.21% success rate) and surfaced 137 priority leads (43 Hot, 94 Warm), led by Jakarta (54 leads, 39%) and Trade & Business (73 leads, 53%)."
         }
     ],
     "certificates": [
